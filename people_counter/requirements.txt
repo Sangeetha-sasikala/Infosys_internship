@@ -1,0 +1,8 @@
+flask
+opencv-python
+ultralytics
+numpy
+pandas
+flask-login
+flask-jwt-extended
+matplotlib
